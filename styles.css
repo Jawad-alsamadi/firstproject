@@ -1,8 +1,20 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  background: #f0eee9;
+  color: #1f1f1a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
 .app-shell {
   min-height: 100vh;
   background: radial-gradient(circle at top, #fef8eb 0%, #f5f1ea 35%, #e6e4df 100%);
-  color: #1f1f1a;
-  font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   display: flex;
   flex-direction: column;
 }
@@ -10,7 +22,8 @@
 .hero {
   padding: 4rem 1.5rem 3rem;
   text-align: center;
-  background-image: linear-gradient(180deg, rgba(6, 28, 43, 0.8), rgba(6, 28, 43, 0.4)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80');
+  background-image: linear-gradient(180deg, rgba(6, 28, 43, 0.8), rgba(6, 28, 43, 0.45)),
+    url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80');
   background-size: cover;
   background-position: center;
   color: #fdfcf7;
@@ -197,3 +210,4 @@ footer {
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
   }
 }
+
